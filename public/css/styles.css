@@ -1,0 +1,32 @@
+/* General page setup */
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f8f9fa; /* light gray */
+  font-family: Arial, sans-serif;
+}
+
+/* Form container */
+.form-signin {
+  max-width: 330px;
+  padding: 15px;
+}
+
+
+
+/* Input spacing */
+.form-floating {
+  margin-bottom: 10px;
+}
+
+/* Sign in button */
+button[type="submit"] {
+  margin-top: 10px;
+}
+
+/* Footer text */
+.text-muted {
+  font-size: 0.9rem;
+}

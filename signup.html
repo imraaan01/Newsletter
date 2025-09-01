@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="text-center">
+    <main
+      class="form-signin w-100 m-auto"
+      style="max-width: 400px; padding: 20px"
+    >
+      <form action="/" method="POST">
+        <!-- Logo -->
+        <img
+          class="mb-4"
+          src="/images/Linkedin.png"
+          alt="Logo"
+          width="72"
+          height="57"
+        />
+
+        <h1 class="h3 mb-3 fw-normal">Signup to My Newsletter</h1>
+
+        <!-- Form Fields -->
+        <div class="form-floating mb-2">
+          <input
+            name="fName"
+            type="text"
+            class="form-control"
+            id="firstName"
+            placeholder="First Name"
+            required
+            autofocus
+          />
+          <label for="firstName">First Name</label>
+        </div>
+
+        <div class="form-floating mb-2">
+          <input
+            name="lName"
+            type="text"
+            class="form-control"
+            id="lastName"
+            placeholder="Last Name"
+            required
+          />
+          <label for="lastName">Last Name</label>
+        </div>
+
+        <div class="form-floating mb-2">
+          <input
+            type="email"
+            name="email"
+            class="form-control"
+            id="email"
+            placeholder="Email"
+            required
+          />
+          <label for="email">Email address</label>
+        </div>
+
+        <button class="w-100 btn btn-lg btn-primary" type="submit">
+          Sign Up
+        </button>
+
+        <p class="mt-5 mb-3 text-muted">&copy; Imran Murtala</p>
+      </form>
+    </main>
+  </body>
+</html>
